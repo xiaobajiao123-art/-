@@ -148,6 +148,16 @@ const projects=[
     "cover": "assets/projects/annual-report/cover-2021.webp",
     "width": 1228,
     "height": 1401
+  },
+  {
+    "id": "spring-brand-film",
+    "title": "春节品牌片",
+    "category": "品牌影像 / 节日创意",
+    "description": "春节品牌片。",
+    "href": "project-spring-brand-film.html",
+    "cover": "assets/projects/spring-brand-film/cover.webp",
+    "width": 2400,
+    "height": 1350
   }
 ];
 const projectHeights={forma:1180,still:760,echo:1200,mono:1000,field:860,void:780};
